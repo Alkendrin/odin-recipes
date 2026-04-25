@@ -1,0 +1,30 @@
+body {
+  background-color: ivory;
+  margin: 10px 24px;
+}
+
+h1 {
+  font-family: Garamond;
+}
+
+a {
+  font-size: 18px;
+}
+
+li {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 10px;
+  background-color: rgb(255, 255, 182);
+  padding: 5px;
+}
+
+img {
+  width: 300px;
+}
+
+p {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  width: 500px;
+  background-color: rgb(220, 220, 214);
+  padding: 10px;
+}
